@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the XMorph paper and identify the software commit used."
+title: "XMorph"
+type: software
+authors:
+  - name: ALSER Lab
+repository-code: "https://github.com/ALSER-Lab/XMorph"
+preferred-citation:
+  type: article
+  title: "XMorph: Explainable Brain Tumor Analysis Via LLM-Assisted Hybrid Deep Intelligence"
+  authors:
+    - {family-names: "Salem Ghahfarokhi", given-names: "Sepehr"}
+    - {family-names: "Esfahani", given-names: "M. Moein"}
+    - {family-names: "Sunderraman", given-names: "Raj"}
+    - {family-names: "Calhoun", given-names: "Vince"}
+    - {family-names: "Alser", given-names: "Mohammed"}
+  year: 2026
+  journal: arXiv
+  url: "https://arxiv.org/abs/2602.21178"
