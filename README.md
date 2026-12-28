@@ -2,6 +2,8 @@
 
 <p align="center">
   <a href="https://www.gsu.edu/"><img src="https://raw.githubusercontent.com/amir-sbg/FlexSplat/main/docs/logos/georgia-state.png" height="52" alt="Georgia State University"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://alserlab.github.io/"><img src="https://alserlab.github.io/assets/img/logo/AlserLabHeaderLogo.png" height="52" alt="ALSER Lab"></a>
 </p>
 
 <p align="center">
