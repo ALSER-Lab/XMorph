@@ -1,8 +1,31 @@
-# XMorph | Research preview
+# XMorph: Explainable Brain Tumor Analysis Via LLM-Assisted Hybrid Deep Intelligence
 
-Explore information-weighted boundary normalization (IWBN) on a segmented MRI slice. Compare the normalized and weighted contour, export 36 measurements, or train a three-class research classifier with patient-held-out folds.
+<p align="center">
+  <a href="https://www.gsu.edu/"><img src="https://raw.githubusercontent.com/amir-sbg/FlexSplat/main/docs/logos/georgia-state.png" height="52" alt="Georgia State University"></a>
+</p>
 
-[Paper](https://arxiv.org/abs/2602.21178) · [Historical notebooks](https://github.com/ALSER-Lab/XMorph/tree/539d008b76b08781b5614cbfcbf77ac55d43bc9c/Script) · [Validation notes](VALIDATION.md)
+<p align="center">
+  <strong>Sepehr Salem Ghahfarokhi</strong> · M. Moein Esfahani · Raj Sunderraman · Vince Calhoun · Mohammed Alser
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2602.21178"><img src="https://img.shields.io/badge/arXiv-2602.21178-b31b1b" alt="arXiv 2602.21178"></a>
+  <img src="https://img.shields.io/badge/ICCABS_2026-Best_Student_Paper_Award-b8860b" alt="ICCABS 2026 Best Student Paper Award">
+  <img src="https://img.shields.io/badge/Python-3.12-3776ab" alt="Python 3.12">
+  <img src="https://img.shields.io/badge/status-research_preview-475569" alt="Research preview">
+</p>
+
+<p align="center">
+  <strong><a href="https://sepehrsalem93-xmorph-public-demoapp-development-zsghp3.streamlit.app/">Try the interactive demo</a></strong> ·
+  <a href="https://arxiv.org/pdf/2602.21178">Paper PDF</a> ·
+  <a href="CITATION.cff">Citation</a> ·
+  <a href="VALIDATION.md">Validation notes</a> ·
+  <a href="https://github.com/ALSER-Lab/XMorph/tree/539d008b76b08781b5614cbfcbf77ac55d43bc9c/Script">Historical notebooks</a>
+</p>
+
+How does an irregular tumor boundary affect shape measurements? In the online demo, move the slider to change a synthetic contour and compare its normalized and information-weighted representations (IWBN). Download all 36 measurements as a CSV.
+
+The local tools also support segmented MRI slices and three-class classifier training with patient-held-out folds.
 
 **Research only.** This preview does not reproduce the publication's performance estimates. It includes neither patient data nor pretrained tumor models. A three-class model assumes a tumor is present and cannot screen for cancer.
 
