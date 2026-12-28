@@ -19,6 +19,7 @@
 
 <p align="center">
   <strong><a href="https://sepehrsalem93-xmorph-public-demoapp-development-zsghp3.streamlit.app/">Try the interactive demo</a></strong> ·
+  <strong><a href="docs/XMorph.mp4">Project video (24 s)</a></strong> ·
   <a href="https://arxiv.org/pdf/2602.21178">Paper PDF</a> ·
   <a href="CITATION.cff">Citation</a> ·
   <a href="VALIDATION.md">Validation notes</a> ·
@@ -30,6 +31,12 @@ How does an irregular tumor boundary affect shape measurements? In the online de
 The local tools also support segmented MRI slices and three-class classifier training with patient-held-out folds.
 
 **Research only.** This preview does not reproduce the publication's performance estimates. It includes neither patient data nor pretrained tumor models. A three-class model assumes a tumor is present and cannot screen for cancer.
+
+## XMorph architecture
+
+![The MRI feeds DeepLabV3 and ResNet-50 in parallel. XGBoost classifies the combined features. Grad-CAM++ and an LLM provide visual and textual explanations.](docs/architecture.png)
+
+[Watch the 24-second walkthrough](docs/XMorph.mp4) to see a synthetic contour become a radial signal and follow both feature paths through the [published framework](https://arxiv.org/abs/2602.21178).
 
 ## Run the local demo
 
