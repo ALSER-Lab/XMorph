@@ -36,6 +36,8 @@ The local tools also support segmented MRI slices and three-class classifier tra
 
 ![The MRI feeds DeepLabV3 and ResNet-50 in parallel. XGBoost classifies the combined features. Grad-CAM++ and an LLM provide visual and textual explanations.](docs/architecture.png)
 
+[Open the full-resolution architecture figure (PDF)](docs/architecture.pdf)
+
 [Watch the 24-second walkthrough](docs/XMorph.mp4) to see a synthetic contour become a radial signal and follow both feature paths through the [published framework](https://arxiv.org/abs/2602.21178).
 
 ## Run the local demo
