@@ -32,7 +32,9 @@ How does an irregular tumor boundary affect shape measurements? In the online de
 
 The local tools also support segmented MRI slices and three-class classifier training with patient-held-out folds.
 
-**Research only.** This preview does not reproduce the publication's performance estimates. It includes neither patient data nor pretrained tumor models. A three-class model assumes a tumor is present and cannot screen for cancer.
+**Reproducibility.** Sepehr Salem Ghahfarokhi, first author of the XMorph paper, reports reproducing the published results in his own runs. The [validation notes](VALIDATION.md) describe the checks documented for this preview. The public boundary demo uses synthetic data and does not test classification performance.
+
+**Research only.** This preview includes neither patient data nor pretrained tumor models. A three-class model assumes a tumor is present and cannot screen for cancer.
 
 ## XMorph architecture
 
