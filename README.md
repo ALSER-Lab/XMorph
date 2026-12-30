@@ -102,6 +102,10 @@ python -m xmorph.train_unet
 
 These adapt the lab's ResNet50, ResNet101 and U-Net experiments. Data defaults to data/ (override XMORPH_DATA). Use a fresh working directory for each run to avoid overwriting runs/. Set XMORPH_SEG to a trusted v2 ResNet101 state dictionary or compatible weights-only checkpoint for the automatic mask option. Other backbones are unsupported by the demo. Never load untrusted weights.
 
-## Citation and permissions
+## Citation and license
 
-See CITATION.cff for the preprint. Cite the commit used. No new license is granted by this preview. Confirm software and weight distribution rights with the maintainers before release.
+Please cite the paper listed in [CITATION.cff](CITATION.cff) and identify the commit you used.
+
+The [MIT License](LICENSE) covers original XMorph source code in `xmorph/`, `app.py`, `public_demo/app.py`, and `tests/`. This grant excludes archived notebooks, third-party code, datasets, model weights, logos, figures, and publications. Their respective terms apply.
+
+XMorph is a research prototype. It has not been validated for clinical diagnosis.
