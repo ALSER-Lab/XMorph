@@ -14,6 +14,7 @@
 
 <p align="center">
   <a href="https://arxiv.org/abs/2602.21178"><img src="https://img.shields.io/badge/arXiv-2602.21178-b31b1b" alt="arXiv 2602.21178"></a>
+  <a href="https://doi.org/10.5281/zenodo.25781988"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25781988-1682d4" alt="XMorph software DOI"></a>
   <img src="https://img.shields.io/badge/ICCABS_2026-Best_Student_Paper_Award-b8860b" alt="ICCABS 2026 Best Student Paper Award">
   <img src="https://img.shields.io/badge/Python-3.12-3776ab" alt="Python 3.12">
   <img src="https://img.shields.io/badge/status-research_preview-475569" alt="Research preview">
@@ -105,6 +106,11 @@ python -m xmorph.train_unet
 These adapt the lab's ResNet50, ResNet101 and U-Net experiments. Data defaults to data/ (override XMORPH_DATA). Use a fresh working directory for each run to avoid overwriting runs/. Set XMORPH_SEG to a trusted v2 ResNet101 state dictionary or compatible weights-only checkpoint for the automatic mask option. Other backbones are unsupported by the demo. Never load untrusted weights.
 
 ## Citation and license
+
+**XMorph software on Zenodo**
+
+- [All versions](https://doi.org/10.5281/zenodo.25781988)
+- [Archived release 10.5281/zenodo.25781989](https://doi.org/10.5281/zenodo.25781989)
 
 Please cite the paper listed in [CITATION.cff](CITATION.cff) and identify the commit you used.
 
