@@ -5,6 +5,7 @@ type: software
 authors:
   - name: ALSER Lab
 repository-code: "https://github.com/ALSER-Lab/XMorph"
+doi: "10.5281/zenodo.25781988"
 preferred-citation:
   type: article
   title: "XMorph: Explainable Brain Tumor Analysis Via LLM-Assisted Hybrid Deep Intelligence"
